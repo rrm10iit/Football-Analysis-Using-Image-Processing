@@ -2,6 +2,9 @@
 
 This project performs detailed football analysis using YOLOv5 for object detection and tracking, ByteTrack for object tracking, and various other techniques to enhance player and ball analysis.
 
+<img width="2468" height="1276" alt="image" src="https://github.com/user-attachments/assets/de215676-230c-424e-8df4-d20d1fe51f96" />
+
+
 ## Features
 
 - **Player and Ball Detection**: Utilizes YOLOv5 trained on a Roboflow dataset to annotate players, balls, and referees.
